@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 30% 97%;
+    --foreground: 222 32% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 32% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 32% 11%;
+    --primary: 151 58% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 211 44% 94%;
+    --secondary-foreground: 217 42% 18%;
+    --muted: 210 28% 94%;
+    --muted-foreground: 218 11% 43%;
+    --accent: 37 91% 55%;
+    --accent-foreground: 24 42% 16%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 24% 88%;
+    --input: 214 24% 88%;
+    --ring: 151 58% 28%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 220 28% 7%;
+    --foreground: 210 30% 96%;
+    --card: 220 24% 10%;
+    --card-foreground: 210 30% 96%;
+    --popover: 220 24% 10%;
+    --popover-foreground: 210 30% 96%;
+    --primary: 150 55% 48%;
+    --primary-foreground: 154 50% 8%;
+    --secondary: 217 27% 16%;
+    --secondary-foreground: 210 30% 96%;
+    --muted: 220 22% 15%;
+    --muted-foreground: 215 16% 69%;
+    --accent: 38 92% 58%;
+    --accent-foreground: 24 42% 12%;
+    --destructive: 0 68% 49%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217 23% 19%;
+    --input: 217 23% 19%;
+    --ring: 150 55% 48%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    max-width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-foreground antialiased;
+    max-width: 100%;
+    overflow-x: hidden;
+    font-family:
+      Inter,
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+  }
+
+  ::selection {
+    @apply bg-primary/20 text-foreground;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply border border-white/60 bg-white/[0.78] shadow-soft backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.06];
+  }
+
+  .rural-grid {
+    background-image:
+      linear-gradient(to right, hsl(var(--border) / 0.34) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--border) / 0.34) 1px, transparent 1px);
+    background-size: 34px 34px;
+  }
+}

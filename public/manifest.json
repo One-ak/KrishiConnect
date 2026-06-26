@@ -1,0 +1,17 @@
+{
+  "name": "KrishiConnect",
+  "short_name": "KrishiConnect",
+  "description": "Farmer data collection and management platform",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f8f6ef",
+  "theme_color": "#1f6f4a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
